@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料探花_探花榜资讯_黑料探花榜单解读</title>
+<meta name="description" content="黑料探花专注探花榜资讯梳理与黑料探花线索归档，提供榜单动态、人物点评、事件梳理与检索筛选，帮助读者快速读懂每期探花榜变化。">
+<meta name="keywords" content="黑料探花,探花榜,探花榜资讯,黑料探花榜单">
+<meta name="author" content="黑料探花">
+<meta property="og:title" content="黑料探花_探花榜资讯_黑料探花榜单解读">
+<meta property="og:description" content="黑料探花专注探花榜资讯梳理与线索归档，提供榜单动态、人物点评与检索筛选。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#12161f;
+  --ink-2:#39414f;
+  --ink-3:#66707f;
+  --paper:#f5f7fa;
+  --card:#ffffff;
+  --line:#dfe5ec;
+  --brand:#c8324a;
+  --brand-2:#8f1f33;
+  --brand-soft:#fdecef;
+  --gold:#c08a2e;
+  --teal:#1f6f78;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(18,22,31,.08);
+  --shadow-lg:0 20px 48px rgba(18,22,31,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:.2px}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.18rem;font-weight:900;color:var(--brand-2);white-space:nowrap}
+.logo .mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.95rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 6px 14px rgba(200,50,74,.3)}
+.nav-toggle{margin-left:auto;display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--ink-2)}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-soft)}
+.nav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-2)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 12% 0%,#ffe8ec 0%,transparent 60%),linear-gradient(180deg,#fff 0%,var(--paper) 100%);padding:3.4rem 0 3rem}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.4px}
+.hero h1{font-size:clamp(1.9rem,5.2vw,3.05rem);margin:1rem 0 .8rem;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.lede{color:var(--ink-2);font-size:1.05rem;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.15rem;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(200,50,74,.26)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(200,50,74,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-2)}
+.btn:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-2);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-3);padding:.6rem .9rem;border-top:1px solid var(--line)}
+
+/* section base */
+section{padding:3rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem)}
+.sec-head .sub{color:var(--ink-3);font-size:.92rem;max-width:52ch}
+.tagline{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase;margin-bottom:.35rem}
+
+/* filters */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search{flex:1 1 260px;min-width:220px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem}
+.search input{flex:1;border:0;outline:0;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink)}
+.search:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4rem .9rem;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:var(--brand);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.chip:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.result-note{font-size:.86rem;color:var(--ink-3);margin:0 0 1rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd8e4}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9eef4}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(18,22,31,.82);color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .55rem;border-radius:8px;backdrop-filter:blur(4px)}
+.badge.hot{background:rgba(200,50,74,.92)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-foot{margin-top:auto;padding-top:.7rem;display:flex;align-items:center;gap:.6rem;justify-content:space-between}
+.act{display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand-2)}
+.act:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.act.liked{background:var(--brand-soft);border-color:#f2b8c3;color:var(--brand-2);font-weight:700}
+.act.saved{background:#eef4ff;border-color:#b9cdf7;color:#22447f;font-weight:700}
+.more-link{color:var(--brand-2);font-weight:700;font-size:.86rem}
+
+/* ranking list */
+.rank-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-row{display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:center;padding:1rem 1.15rem;border-bottom:1px solid var(--line);transition:background .2s}
+.rank-row:last-child{border-bottom:0}
+.rank-row:hover{background:#fafbfd}
+.rank-no{font-size:1.35rem;font-weight:900;color:var(--brand);font-variant-numeric:tabular-nums}
+.rank-row:nth-child(1) .rank-no{color:var(--gold)}
+.rank-row:nth-child(2) .rank-no{color:var(--brand)}
+.rank-row:nth-child(3) .rank-no{color:var(--teal)}
+.rank-main h3{font-size:1rem;margin-bottom:.2rem}
+.rank-main p{font-size:.86rem;color:var(--ink-2);margin:0}
+.rank-score{text-align:right;font-size:.8rem;color:var(--ink-3)}
+.rank-score b{display:block;font-size:1.05rem;color:var(--ink)}
+
+/* analysis two col */
+.split{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel h3{font-size:1.05rem;margin-bottom:.6rem}
+.panel p{font-size:.93rem;color:var(--ink-2)}
+.kv{display:grid;gap:.6rem;margin-top:.8rem}
+.kv div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding-bottom:.5rem;font-size:.88rem;color:var(--ink-2)}
+.kv b{color:var(--ink)}
+.quote{border-left:4px solid var(--brand);background:var(--brand-soft);padding:.9rem 1rem;border-radius:0 12px 12px 0;font-size:.92rem;color:var(--brand-2);margin-top:1rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem}
+.faq summary{cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details[open]{box-shadow:var(--shadow)}
+.faq .ans{padding:0 1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* cta */
+.cta{background:linear-gradient(135deg,#1a2231,#2a1520 65%,#4a1626);color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;box-shadow:var(--shadow-lg)}
+.cta h2{color:#fff;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta p{color:#d7dce6;max-width:62ch;margin:.8rem auto 1.4rem;font-size:.95rem}
+
+/* footer */
+.site-footer{background:#12161f;color:#c4cbd7;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer a:hover{color:#ff8ea0}
+.site-footer p,.site-footer li{font-size:.86rem;margin-bottom:.4rem;color:#9aa4b4}
+.foot-bottom{border-top:1px solid #263041;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#7d8797;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow-lg)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(18,22,31,.55);display:none;place-items:center;z-index:80;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);max-height:85vh;overflow:auto}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-family:inherit;font-size:.92rem;margin-bottom:.7rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.to-top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:.5rem 5vw 1rem;display:none;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem .6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .rank-row{grid-template-columns:44px 1fr;gap:.7rem}
+  .rank-score{grid-column:1/-1;text-align:left;display:flex;gap:.8rem;align-items:baseline}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料探花 首页">
+      <span class="mark">黑</span>黑料探花
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#ranking">探花榜</a>
+      <a href="#archive">榜单档案</a>
+      <a href="#analysis">深度解读</a>
+      <a href="#people">人物点评</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">● 本期更新 2026/12/03</span>
+        <h1>黑料探花：读懂每一期<em>探花榜</em>的升降逻辑</h1>
+        <p class="lede">黑料探花长期追踪探花榜的席位变化、线索来源与舆论走向，把零散的信息整理成可检索、可回看、可对比的榜单档案。我们不做情绪化的断言，只把每一次名次变动背后的公开线索、时间节点与讨论焦点摆到台面上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看本期探花榜</a>
+          <a class="btn btn-ghost" href="#archive">检索榜单档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>286</b><span>已归档榜单期数</span></div>
+          <div><b>4,120</b><span>收录线索条目</span></div>
+          <div><b>90%</b><span>核心线索可回溯</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/tanhuahero/900/620" alt="黑料探花本期探花榜席位变化趋势示意图，展示榜单新鲜度与讨论热度曲线" width="900" height="620" loading="eager">
+        <figcaption>探花榜席位热度走势（示意）·数据整理：黑料探花编辑部</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tagline">Ranking Board</span>
+          <h2>本期探花榜 TOP 席位</h2>
+          <p class="sub">按线索完整度、讨论热度与时间新鲜度三项加权排序，每位席位附最近一次变动说明，方便读者对照上期榜单阅读。</p>
+        </div>
+      </div>
+
+      <div class="rank-list" role="list">
+        <article class="rank-row" role="listitem">
+          <div class="rank-no">01</div>
+          <div class="rank-main">
+            <h3>「南岸旧巷」线索合集首次登顶探花榜</h3>
+            <p>三条独立线索在同一周内互相印证，时间线清晰，是本期讨论度最高的条目。</p>
+          </div>
+          <div class="rank-score">综合分<b>96.4</b>较上期 ↑2</div>
+        </article>
+        <article class="rank-row" role="listitem">
+          <div class="rank-no">02</div>
+          <div class="rank-main">
+            <h3>「夜间巴士」争议持续发酵，位列次席</h3>
+            <p>讨论从单点事件扩展到公共出行话题，热度回落但线索密度仍在提升。</p>
+          </div>
+          <div class="rank-score">综合分<b>94.1</b>持平</div>
+        </article>
+        <article class="rank-row" role="listitem">
+          <div class="rank-no">03</div>
+          <div class="rank-main">
+            <h3>「旧仓库录音」时间戳补全，名次上升</h3>
+            <p>新的时间戳校对结果让原本模糊的段落变得可核实，黑料探花已完成交叉比对。</p>
+          </div>
+          <div class="rank-score">综合分<b>91.8</b>较上期 ↑5</div>
+        </article>
+        <article class="rank-row" role="listitem">
+          <div class="rank-no">04</div>
+          <div class="rank-main">
+            <h3>「北站候车厅」条目进入观察名单</h3>
+            <p>线索仍以转述为主，暂未进入高位，编辑部标注为待验证状态。</p>
+          </div>
+          <div class="rank-score">综合分<b>88.7</b>较上期 ↑1</div>
+        </article>
+        <article class="rank-row" role="listitem">
+          <div class="rank-no">05</div>
+          <div class="rank-main">
+            <h3>「老城区书店」旧线索重新被提起</h3>
+            <p>因一条补充说明而被重新翻阅，属于回落后的二次上榜案例。</p>
+          </div>
+          <div class="rank-score">综合分<b>86.2</b>较上期 ↓3</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tagline">Archive</span>
+          <h2>榜单档案与线索检索</h2>
+          <p class="sub">输入关键词或选择分类标签，快速筛选黑料探花的归档条目。支持按标题、摘要与标签同时匹配。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索探花榜条目、人物或时间节点…" aria-label="搜索榜单档案">
+        </label>
+        <div class="chips" id="chipGroup" role="group" aria-label="分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-cat="line" aria-pressed="false" type="button">线索类</button>
+          <button class="chip" data-cat="event" aria-pressed="false" type="button">事件类</button>
+          <button class="chip" data-cat="people" aria-pressed="false" type="button">人物类</button>
+          <button class="chip" data-cat="board" aria-pressed="false" type="button">榜单类</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 8 条归档条目</p>
+
+      <div class="grid grid-3" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tagline">Insight</span>
+          <h2>黑料探花深度解读：榜单为何会变</h2>
+          <p class="sub">榜单不是一次性判断，而是一套持续修正的秩序。以下从三个角度拆解探花榜名次波动的常见原因。</p>
+        </div>
+      </div>
+      <div class="split">
+        <article class="panel">
+          <h3>一、线索完整度决定上限</h3>
+          <p>一条线索能否留在探花榜高位，首要看它是否具备完整链条：时间、地点、人物、可核对的细节以及后续反馈。缺少其中任何一项，名次往往会在下一期回落。黑料探花在整理时会把线索拆成若干可验证节点，并标注来源类型，避免把转述当成事实。</p>
+          <p>以「旧仓库录音」为例，早期条目只有一段文字描述，排在二十位之外；当时间戳被补全并经两位读者交叉确认后，名次连续两期上升，最终进入前三。这正是完整度带来的名次修复。</p>
+          <h3>二、讨论热度只影响短期波动</h3>
+          <p>热度是一条快变量，它能在一两天内把条目推上高位，也会在话题转移后迅速回落。真正决定长期席位的是线索质量。「夜间巴士」争议在周一出现集中讨论，名次冲上第二，随后热度下降，但线索密度仍在增加，因此位置保持稳定。</p>
+          <h3>三、时间新鲜度与二次上榜</h3>
+          <p>部分条目属于旧线索重提，比如「老城区书店」条目。这类条目通常因为补充说明或新的对照材料被重新翻阅，短期内会出现回升，但若没有新的可验证内容，很快又会回落。读者在阅读探花榜时，应留意条目旁边的时间标注与补充记录。</p>
+          <div class="quote">“名次是可以被讨论的，但线索本身必须先站得住。”——黑料探花编辑部整理原则</div>
+        </article>
+        <aside class="panel">
+          <h3>本期数据概览</h3>
+          <div class="kv">
+            <div><span>榜单期数</span><b>第 286 期</b></div>
+            <div><span>新增条目</span><b>17 条</b></div>
+            <div><span>名次上升</span><b>9 条</b></div>
+            <div><span>名次回落</span><b>6 条</b></div>
+            <div><span>待验证</span><b>11 条</b></div>
+            <div><span>平均线索密度</span><b>中高</b></div>
+          </div>
+          <h3 style="margin-top:1.2rem">阅读建议</h3>
+          <p>建议先读席位变动说明，再回到档案区查看该条目的历史版本。两相对照，更容易分辨哪些变化来自新线索，哪些只是热度起落。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tagline">People</span>
+          <h2>人物点评与线索人物速览</h2>
+          <p class="sub">黑料探花对榜上高频出现的人物做简要侧写，只记录公开讨论中反复出现的特征与时间节点，不做私人生活推测。</p>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tanhua1/600/340" alt="线索整理者阿砚在档案馆翻阅纸质记录的示意画面" width="600" height="340" loading="lazy">
+            <span class="badge hot">高频人物</span>
+          </div>
+          <div class="card-body">
+            <h3>阿砚：把碎片拼成时间线的人</h3>
+            <p>连续三个季度参与条目校对，擅长用时间戳复原讨论顺序。其整理的「旧仓库录音」时间表被多条目引用，是本期名次上升的主要推动者之一。</p>
+            <div class="meta"><span>整理类</span><span>校对 41 次</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tanhua2/600/340" alt="夜班公交司机与候车乘客的夜间场景示意，对应夜间巴士争议条目" width="600" height="340" loading="lazy">
+            <span class="badge">讨论焦点</span>
+          </div>
+          <div class="card-body">
+            <h3>夜间巴士争议当事人</h3>
+            <p>因一段夜间行程描述引发广泛讨论，公开回应中强调了时间与路线细节。黑料探花将其相关内容列为事件类归档，等待更多可核对材料入驻。</p>
+            <div class="meta"><span>事件类</span><span>观察中</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tanhua3/600/340" alt="老城区书店门口的旧招牌，对应老城区书店二次上榜线索" width="600" height="340" loading="lazy">
+            <span class="badge">二次上榜</span>
+          </div>
+          <div class="card-body">
+            <h3>书店主理人补录说明</h3>
+            <p>在原有归档下补充了一段说明，让老旧条目的时间节点得以修正。该举动带动条目从第十八位回升至第五位，是典型的补充材料型回升。</p>
+            <div class="meta"><span>补充材料</span><span>回升 13 位</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tagline">FAQ</span>
+          <h2>关于黑料探花与探花榜的常见问题</h2>
+          <p class="sub">我们整理了读者最常提出的疑问，点击标题即可展开查看回答。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黑料探花的探花榜是依据什么排序的？</summary>
+          <div class="ans">主要依据三项：线索完整度、讨论热度与时间新鲜度。完整度权重最高，热度只影响短期波动，时间新鲜度用于区分新条目与补充型旧条目。每期榜单都会在条目旁标注综合分与变动方向。</div>
+        </details>
+        <details>
+          <summary>为什么同一线索在不同期榜单的名次变化很大？</summary>
+          <div class="ans">名次波动通常来自三类原因：一是新增了可核对材料，二是原有时间线被修正，三是热度自然回落。黑料探花会在档案中保留历史版本，读者可以对照查看每一次改动的依据。</div>
+        </details>
+        <details>
+          <summary>未经验证的线索为什么也会进入观察名单？</summary>
+          <div class="ans">进入观察名单不代表确认，只是提示该条目已被收录且待验证。观察名单中的条目综合分会被压低，避免读者误读为已确认事实。</div>
+        </details>
+        <details>
+          <summary>如何向黑料探花提交新的线索？</summary>
+          <div class="ans">页面底部提供线索提交入口，提交时请尽量附上时间、地点与可核对的材料描述。编辑部会对材料做初步整理，再决定是否纳入下一期探花榜。</div>
+        </details>
+        <details>
+          <summary>探花榜的历史数据可以回看吗？</summary>
+          <div class="ans">可以。档案区支持按关键词与分类标签检索，历史条目保留了名次轨迹与补充说明，便于做纵向比较。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你知道的那条线索，交给黑料探花</h2>
+        <p>每一条完整的线索，都可能改变下一期探花榜的席位排序。你可以通过投稿入口提交材料，也可以直接复制当前页面链接，把本期榜单分享给需要对照阅读的人。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="submitBtn" type="button">提交线索</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>黑料探花</h4>
+      <p>黑料探花是一个以探花榜为核心脉络的线索归档站点，持续整理榜单变动、人物侧写与事件时间线，帮助读者在碎片信息中建立可核对的阅读秩序。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#ranking">本期探花榜</a></li>
+        <li><a href="#archive">榜单档案</a></li>
+        <li><a href="#analysis">深度解读</a></li>
+        <li><a href="#people">人物点评</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读提示</h4>
+      <ul>
+        <li><a href="#faq">榜单排序说明</a></li>
+        <li><a href="#faq">线索验证流程</a></li>
+        <li><a href="#cta">线索提交入口</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与更新</h4>
+      <ul>
+        <li>更新时间：2026/12/03</li>
+        <li>期数：第 286 期</li>
+        <li>整理：黑料探花编辑部</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 黑料探花 · 探花榜资讯归档站点</span>
+    <span>本站内容为线索整理与讨论记录，请理性阅读</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交线索给黑料探花</h3>
+    <p style="font-size:.9rem;color:#66707f">请简要描述线索的时间、地点与可核对材料，编辑部会在整理后给出反馈。</p>
+    <input type="text" id="submitTitleInput" placeholder="线索标题（例如：某地某时段记录）" aria-label="线索标题">
+    <textarea id="submitContent" rows="4" placeholder="线索描述与可核对细节…" aria-label="线索描述"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="submitCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="submitConfirm" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料探花",
+  "url":"https://example.com/",
+  "description":"黑料探花专注探花榜资讯梳理与线索归档，提供榜单动态、人物点评、事件梳理与检索筛选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料探花编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* ---------- 档案数据与渲染 ---------- */
+  var items=[
+    {title:'南岸旧巷线索合集：三条独立来源在同一周互相印证', cat:'line', tag:'线索类', desc:'条目从第十一位升至首位，补充了时间线与地点标注，是本期完整度最高的线索合集。', img:'tanhuaA'},
+    {title:'夜间巴士争议：从单点事件扩展为公共出行讨论', cat:'event', tag:'事件类', desc:'讨论热度回落但线索密度上升，公开回应中补充了路线与时间细节，名次保持稳定。', img:'tanhuaB'},
+    {title:'旧仓库录音时间戳补全：名次连续两期上升', cat:'line', tag:'线索类', desc:'新的校对结果让原本模糊的段落变得可核实，已完成交叉比对并进入前三。', img:'tanhuaC'},
+    {title:'北站候车厅条目：进入观察名单待验证', cat:'board', tag:'榜单类', desc:'线索以转述为主，暂未进入高位，标注为待验证状态并纳入下期复核。', img:'tanhuaD'},
+    {title:'老城区书店旧线索二次上榜，回升 13 位', cat:'line', tag:'线索类', desc:'书店主理人补充了一段说明，使老旧条目的时间节点得以修正，带动名次回升。', img:'tanhuaE'},
+    {title:'阿砚的整理方法：用时间戳复原讨论顺序', cat:'people', tag:'人物类', desc:'连续三个季度参与条目校对，其整理的时间表被多条目引用，是名次上升的主要推动力。', img:'tanhuaF'},
+    {title:'探花榜第 285 期回顾：六条线索完成验证', cat:'board', tag:'榜单类', desc:'上期榜单中六条待验证线索在本期完成交叉比对，其中四条名次上调、两条持平。', img:'tanhuaG'},
+    {title:'热度快变量与线索质量：榜单波动的两类原因', cat:'event', tag:'事件类', desc:'梳理探花榜席位波动的常见原因，区分短期热度影响与长期线索质量决定因素。', img:'tanhuaH'}
+  ];
+  var grid=document.getElementById('cardGrid');
+  var resultNote=document.getElementById('resultNote');
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chipGroup .chip');
+  var currentCat='all';
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g,function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function render(list){
+    if(!list.length){
+      grid.innerHTML='<p style="grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:14px;padding:1.6rem;text-align:center;color:#66707f">没有匹配的条目，换个关键词试试，例如「探花榜」「时间戳」「观察名单」。</p>';
+      return;
+    }
+    grid.innerHTML=list.map(function(it,idx){
+      return '<article class="card">'
+        +'<div class="thumb"><img src="https://picsum.photos/seed/'+it.img+'/600/340" alt="黑料探花档案条目配图：'+escapeHtml(it.title)+'" width="600" height="340" loading="lazy">'
+        +'<span class="badge">'+escapeHtml(it.tag)+'</span></div>'
+        +'<div class="card-body">'
+        +'<h3>'+escapeHtml(it.title)+'</h3>'
+        +'<p>'+escapeHtml(it.desc)+'</p>'
+        +'<div class="meta"><span>归档</span><span>2026/12/03</span></div>'
+        +'<div class="card-foot">'
+        +'<button class="act like-btn" type="button" data-idx="'+idx+'" aria-pressed="false">♡ <span class="like-num">0</span></button>'
+        +'<button class="act save-btn" type="button" data-idx="'+idx+'" aria-pressed="false">☆ 收藏</button>'
+        +'<a class="more-link" href="#ranking">查看排名</a>'
+        +'</div></div></article>';
+    }).join('');
+  }
+
+  function filter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var list=items.filter(function(it){
+      var okCat=(currentCat==='all'||it.cat===currentCat);
+      var okKw=!kw||(it.title.toLowerCase().indexOf(kw)>-1||it.desc.toLowerCase().indexOf(kw)>-1||it.tag.toLowerCase().indexOf(kw)>-1);
+      return okCat&&okKw;
+    });
+    render(list);
+    resultNote.textContent='共 '+list.length+' 条归档条目';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentCat=c.getAttribute('data-cat');
+      filter();
+    });
+  });
+  searchInput.addEventListener('input',filter);
+
+  /* ---------- 点赞与收藏（事件委托） ---------- */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    var save=e.target.closest('.save-btn');
+    if(like){
+      var num=like.querySelector('.like-num');
+      var pressed=like.getAttribute('aria-pressed')==='true';
+      if(pressed){
+        like.setAttribute('aria-pressed','false');
+        like.classList.remove('liked');
+        num.textContent=Math.max(0,parseInt(num.textContent,10)-1);
+      }else{
+        like.setAttribute('aria-pressed','true');
+        like.classList.add('liked');
+        num.textContent=parseInt(num.textContent,10)+1;
+        showToast('已为这条探花榜档案点赞');
+      }
+    }
+    if(save){
+      var sp=save.getAttribute('aria-pressed')==='true';
+      if(sp){
+        save.setAttribute('aria-pressed','false');
+        save.classList.remove('saved');
+        save.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        save.setAttribute('aria-pressed','true');
+        save.classList.add('saved');
+        save.textContent='★ 已收藏';
+        showToast('已收藏到你的榜单夹');
+      }
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modal=document.getElementById('submitModal');
+  var submitBtn=document.getElementById('submitBtn');
+  var submitCancel=document.getElementById('submitCancel');
+  var submitConfirm=document.getElementById('submitConfirm');
+  var submitContent=document.getElementById('submitContent');
+  var submitTitleInput=document.getElementById('submitTitleInput');
+  function openModal(){modal.classList.add('show');submitTitleInput.focus();}
+  function closeModal(){modal.classList.remove('show');}
+  submitBtn.addEventListener('click',openModal);
+  submitCancel.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  submitConfirm.addEventListener('click',function(){
+    if(!submitTitleInput.value.trim()||!submitContent.value.trim()){
+      showToast('请填写线索标题与描述');
+      return;
+    }
+    showToast('线索已提交，编辑部将整理后反馈');
+    submitTitleInput.value='';submitContent.value='';
+    closeModal();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){a.classList.remove('active');});
+          var active=navLinks.find(function(a){return a.getAttribute('href')==='#'+en.target.id;});
+          if(active)active.classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+
+  /* ---------- 初始化 ---------- */
+  filter();
+})();
+</script>
+</body>
+</html>
